@@ -22,7 +22,7 @@ Star Wars evrenindeki yıldız gemilerini keşfetmek için basit ve kullanıcı 
 
 ```bash
 # Projeyi klonla
-git clone [proje-url]
+git clone https://github.com/KubilAydin/StarWarsStarshipsApp.git
 
 # Dizine gir
 cd starwars-starships
